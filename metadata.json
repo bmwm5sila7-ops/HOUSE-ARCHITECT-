@@ -1,0 +1,6 @@
+{
+  "name": "HOUSE ARCHITECT",
+  "description": "Interaktiv 2D va 3D uy loyihalash, xonalar va devorlarni modellashtirish hamda materiallar hisob-kitobi dasturi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
